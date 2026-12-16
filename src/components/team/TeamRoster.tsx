@@ -11,6 +11,8 @@ import {
   DEFAULT_MEMBER_PLACEHOLDER,
   getOrderedDomainMembers,
 } from "@/data/team";
+import { Icon } from "@/components/ui/Icon";
+import { ProfileLinks } from "@/components/team/ProfileLinks";
 
 const initialsOf = (name: string) =>
   name
@@ -57,11 +59,8 @@ const MemberPhoto: React.FC<{
   sizes: string;
   className?: string;
 }> = ({ src, alt, sizes, className = "object-cover" }) => {
-  const [currentSrc, setCurrentSrc] = useState(src);
-
-  useEffect(() => {
-    setCurrentSrc(src);
-  }, [src]);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const currentSrc = failedSrc === src ? DEFAULT_MEMBER_PLACEHOLDER : src;
 
   return (
     <Image
@@ -72,7 +71,7 @@ const MemberPhoto: React.FC<{
       className={className}
       onError={() => {
         if (currentSrc !== DEFAULT_MEMBER_PLACEHOLDER) {
-          setCurrentSrc(DEFAULT_MEMBER_PLACEHOLDER);
+          setFailedSrc(src);
         }
       }}
     />
