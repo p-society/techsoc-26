@@ -93,11 +93,19 @@ export const alumniMentors: AlumniMentor[] = [
  * `position` tunes object-position for photos with unusual framing.
  * Domain `members` come from the TechSoc 2026 recruitment list (names only).
  */
+export interface MemberProfile {
+  linkedin?: string;
+  github?: string;
+  year?: string;
+}
+
 export interface RosterMember {
   name: string;
   image?: string;
   position?: string;
   linkedin?: string;
+  github?: string;
+  year?: string;
   email?: string;
 }
 
@@ -160,6 +168,205 @@ export const memberPhotoMap: Record<string, string> = {
   "Ashutosh Mishra": "/images/team/Ashutosh Mishra.png",
   "Ashutosh": "/images/team/Ashutosh Mishra.png",
   "Akshay Kumar": "/images/team/Akshay Kumar.jpg",
+  "Likhith Kumar S": "/images/team/Likhith Kumar S.jpeg",
+  "Aditya Narayan": "/images/team/Aditya Narayan.jpeg",
+  "Ajit Kumar Panigrahi": "/images/team/Ajit Kumar Panigrahi.jpg",
+  "Ashika Choudhary": "/images/team/Ashika Choudhary.jpeg",
+  "Laxmi Bagh": "/images/team/Laxmi Bagh.jpeg",
+  "Mahika Singh": "/images/team/Mahika Singh.jpg",
+  "Misbah Banday": "/images/team/Misbah Banday.jpeg",
+  "Rudra Kedia": "/images/team/Rudra Kedia.jpg",
+  "Samyabrata Jana": "/images/team/Samyabrata Jana.jpg",
+  "Shree Das": "/images/team/Shree Das.jpg",
+  "Swastika Biswal": "/images/team/Swastika.jpg",
+};
+
+export const memberProfiles: Record<string, MemberProfile> = {
+  "Anshu Kumar": {
+    linkedin: "https://www.linkedin.com/in/artistic-programmer/",
+  },
+  "Likhith Kumar S": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/likhith-kumar-s-689492391/",
+    github: "https://github.com/The-Oblivious-One",
+  },
+  "Aman Deep Pandit": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/amandeeppandit",
+    github: "https://github.com/amandeep-006",
+  },
+  "Ajit Kumar Panigrahi": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/ajit-kumar-panigrahi-bb38a738b",
+    github: "https://github.com/Ajitkumar696",
+  },
+  "Garvit Pahuja": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/garvitpahuja98",
+    github: "https://github.com/garvitpahuja98",
+  },
+  "Garvit": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/garvitpahuja98",
+    github: "https://github.com/garvitpahuja98",
+  },
+  "Laxmi Bagh": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/laxmi-bagh-3bb29736a",
+    github: "https://github.com/laxmi12-beep",
+  },
+  "Bhavesh Bhatera": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/bhaveshbhatera",
+    github: "https://github.com/bhav-1007",
+  },
+  "Sajid Hameed Wani": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/sajid-hameed-wani-a18467378",
+    github: "https://github.com/SajidHameed2120",
+  },
+  "Mohit Ranjan": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/mohit-ranjan-903877370",
+    github: "https://github.com/MohitRanjan2",
+  },
+  "Pratyush Kumar Sio": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/pratyush-kumar-sio-116052388/",
+    github: "https://github.com/Kirasensei19",
+  },
+  "Swastika Biswal": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/swastika-it/",
+    github: "https://github.com/Swastika-IT",
+  },
+  "Babar Mohiudin Mir": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/babar-mohiudin-mir-32bb18304",
+    github: "https://github.com/Babar-mir",
+  },
+  "Aditya Narayan": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/aditya-narayan-laha-b8a3a0384/",
+    github: "https://github.com/ADxSD-143",
+  },
+  "Preetika Mishra": {
+    year: "2nd",
+    linkedin: "https://linkedin.com/in/preetika-mishra-647230383",
+    github: "https://github.com/preetmish086",
+  },
+  "Krishna Vishnoi": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/krishna-vishnoi-353289420",
+    github: "https://github.com/krishnavishnoi",
+  },
+  "Soumyakanta Sahu": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/soumyakanta-sahu-402a11428",
+    github: "https://github.com/soumya526",
+  },
+  "Mahika Singh": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/mahika-singh-497213383",
+    github: "https://github.com/mahika031",
+  },
+  "Ankit Singh": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/ankit-singh-73b258367",
+    github: "https://github.com/Ankit-singh-0-7",
+  },
+  "Ayush Gupta": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/ayush-gupta-655624394/",
+    github: "https://github.com/thetrendsetter21",
+  },
+  "Amitesh Sarangi": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/amitesh-sarangi-933672371/",
+    github: "https://github.com/amitesh-0",
+  },
+  "Ojas Raj": {
+    linkedin: "https://www.linkedin.com/in/ojasraj",
+  },
+  "Shubranshu Kumar Mishra": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/shubranshu-mishra-0608092b5",
+    github: "https://github.com/Subu780",
+  },
+  "Aryan Verma": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/aryan-verma-58177a2ba",
+    github: "https://github.com/aryan2202-cpu",
+  },
+  "Preeti Pragyan Mishra": {
+    year: "2nd",
+    linkedin: "https://linkedin.com/in/preeti-pragyan-mishra-05382a31b",
+    github: "https://github.com/PreetiPMishra-Codes",
+  },
+  "Hariom Joshi": {
+    year: "2nd",
+    linkedin: "https://linkedin.com/in/hariomjoshi45",
+    github: "https://github.com/hari45wavin",
+  },
+  "Vaibhav Maheshwari": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/vaibhav-maheshwari-836b14381",
+    github: "https://github.com/vaibhav-maheshwari22",
+  },
+  "Mohd Arhaan Siddiqui": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/mohd-arhaan-siddiqui-279aba373/",
+    github: "https://github.com/Arhaan1008",
+  },
+  "Devank Joshi": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/devank-joshi-2811933ba",
+    github: "https://github.com/Unknown-cp",
+  },
+  "Misbah Banday": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/misbah-banday-1242121b3",
+    github: "https://github.com/MisbahBanday",
+  },
+  "R Yamuna": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/yamuna-r-a2a556416",
+    github: "https://github.com/yamuna898",
+  },
+  "Yamuna": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/yamuna-r-a2a556416",
+    github: "https://github.com/yamuna898",
+  },
+  "Ashutosh Mishra": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/ashutosh-mishra-algopsycho77",
+    github: "https://github.com/am17-git",
+  },
+  "Ashutosh": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/ashutosh-mishra-algopsycho77",
+    github: "https://github.com/am17-git",
+  },
+  "Akshay Kumar": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/akshay-kumar-5779b5383",
+    github: "https://github.com/akshhh16",
+  },
+  "Rudra Kedia": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/rudra-kedia-b425043rk",
+    github: "https://github.com/RudraKedia",
+  },
+  "Shree Das": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/shree-das-a554a1392/",
+    github: "https://github.com/b125116-byte",
+  },
+  "Samyabrata Jana": {
+    year: "2nd",
+    linkedin: "https://www.linkedin.com/in/samyabrata01",
+  },
 };
 
 export const getMemberPhoto = (name: string): string => {
@@ -172,6 +379,16 @@ export const getMemberPhoto = (name: string): string => {
   return match ? match[1] : DEFAULT_MEMBER_PLACEHOLDER;
 };
 
+const getMemberProfile = (name: string): MemberProfile | undefined => {
+  const direct = memberProfiles[name];
+  if (direct) return direct;
+  const normalized = name.trim().toLowerCase();
+  const match = Object.entries(memberProfiles).find(
+    ([k]) => k.trim().toLowerCase() === normalized
+  );
+  return match?.[1];
+};
+
 export const getMemberUrl = (team: DomainTeam, name: string): string | undefined => {
   const normalized = name.trim().toLowerCase();
   const map = team.memberUrls || team.memberProfileUrls;
@@ -182,10 +399,25 @@ export const getMemberUrl = (team: DomainTeam, name: string): string | undefined
     );
     if (match) return match[1];
   }
+  const profile = getMemberProfile(name);
+  if (profile?.linkedin) return profile.linkedin;
   if (normalized === "anshu kumar") {
     return "https://www.linkedin.com/in/artistic-programmer/";
   }
   return undefined;
+};
+
+export const getMemberGithub = (name: string): string | undefined =>
+  getMemberProfile(name)?.github;
+
+export const getMemberYear = (name: string): string | undefined =>
+  getMemberProfile(name)?.year;
+
+export const formatAcademicYear = (year?: string): string | undefined => {
+  if (!year) return undefined;
+  const trimmed = year.trim();
+  if (!trimmed) return undefined;
+  return /year$/i.test(trimmed) ? trimmed : `${trimmed} Year`;
 };
 
 /**
@@ -194,9 +426,9 @@ export const getMemberUrl = (team: DomainTeam, name: string): string | undefined
  */
 export const domainMemberDisplayPriority: Record<string, string[]> = {
   "app-dev": ["Anshu Kumar", "Aman Deep Pandit"],
-  "web-dev": ["Mohit Ranjan", "Anshu Kumar", "Gravity"],
-  "ai-ml": ["Preetika Mishra", "Krishna Vishnoi", "Ayush Gupta"],
-  "cp": ["Aryan Verma", "Preeti Pragyan Mishra", "Hariom Joshi"],
+  "web-dev": ["Laxmi Bagh", "Anshu Kumar", "Ajit Kumar Panigrahi"],
+  "ai-ml": ["Aditya Narayan", "Preetika Mishra", "Ayush Gupta"],
+  "cp": ["Aryan Verma", "Ashika Choudhary", "Hariom Joshi"],
   "infosec": ["Pranjal", "Mohd Arhaan Siddiqui", "R Yamuna"],
 };
 
@@ -258,7 +490,15 @@ export const facultyMentors: RosterMember[] = [
 export const executiveBoard: ExecutiveRole[] = [
   {
     role: "Secretary",
-    members: [{ name: "Spandan Hota", image: "/images/team/spandan.jpg", linkedin: "https://www.linkedin.com/in/spandan-hota" }],
+    members: [
+      {
+        name: "Spandan Hota",
+        image: "/images/team/spandan.jpg",
+        linkedin: "https://www.linkedin.com/in/spandan-hota",
+        github: "https://github.com/burgerphilic18",
+        year: "3rd",
+      },
+    ],
   },
   {
     role: "Joint Secretary",
@@ -290,6 +530,7 @@ export const domainTeams: DomainTeam[] = [
     members: ["Anshu Kumar", "Likhith Kumar S", "Pawan Sharma", "Aman Deep Pandit"],
     memberUrls: {
       "Anshu Kumar": "https://www.linkedin.com/in/artistic-programmer/",
+      "Likhith Kumar S": "https://www.linkedin.com/in/likhith-kumar-s-689492391/",
       "Aman Deep Pandit": "https://www.linkedin.com/in/amandeeppandit",
     },
   },
@@ -309,11 +550,15 @@ export const domainTeams: DomainTeam[] = [
         image: "/images/team/tanim.png",
         position: "50% 20%",
         linkedin: "https://www.linkedin.com/in/tanim10",
+        github: "https://www.github.com/Tanim-10",
+        year: "3rd",
       },
       {
         name: "Sambhu Prasad",
         image: "/images/team/sambhu.png",
         linkedin: "https://www.linkedin.com/in/sambhu-prasad-verma",
+        github: "https://github.com/sam28u",
+        year: "3rd",
       },
     ],
     members: [
@@ -330,12 +575,14 @@ export const domainTeams: DomainTeam[] = [
     ],
     memberUrls: {
       "Anshu Kumar": "https://www.linkedin.com/in/artistic-programmer/",
+      "Ajit Kumar Panigrahi": "https://www.linkedin.com/in/ajit-kumar-panigrahi-bb38a738b",
       "Garvit Pahuja": "https://www.linkedin.com/in/garvitpahuja98",
       "Garvit": "https://www.linkedin.com/in/garvitpahuja98",
+      "Laxmi Bagh": "https://www.linkedin.com/in/laxmi-bagh-3bb29736a",
       "Bhavesh Bhatera": "https://www.linkedin.com/in/bhaveshbhatera",
       "Sajid Hameed Wani": "https://www.linkedin.com/in/sajid-hameed-wani-a18467378",
-      "Mohit Ranjan": "https://www.linkedin.com/in/mohit-ranjan-903877370?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-      "Pratyush Kumar Sio": "https://www.linkedin.com/in/pratyush-kumar-sio-116052388/?isSelfProfile=true",
+      "Mohit Ranjan": "https://www.linkedin.com/in/mohit-ranjan-903877370",
+      "Pratyush Kumar Sio": "https://www.linkedin.com/in/pratyush-kumar-sio-116052388/",
     },
   },
   {
@@ -353,9 +600,14 @@ export const domainTeams: DomainTeam[] = [
         name: "Subham Saraf",
         image: "/images/team/blockchain.jpg",
         linkedin: "https://www.linkedin.com/in/shubham-saraf-396a72332/",
+        github: "https://github.com/shubhamsaraf09",
+        year: "3rd",
       },
     ],
     members: ["Swastika Biswal"],
+    memberUrls: {
+      "Swastika Biswal": "https://www.linkedin.com/in/swastika-it/",
+    },
   },
   {
     id: "ai-ml",
@@ -373,7 +625,9 @@ export const domainTeams: DomainTeam[] = [
         name: "Alok Triphaty",
         image: "/images/team/ai.png",
         position: "75% 52%",
-        linkedin: "https://www.linkedin.com/in/alok-ranjan-tripathy-833678336?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        linkedin: "https://www.linkedin.com/in/alok-ranjan-tripathy-833678336",
+        github: "https://github.com/ArtExists",
+        year: "3rd",
       },
     ],
     members: [
@@ -398,10 +652,12 @@ export const domainTeams: DomainTeam[] = [
     memberUrls: {
       "Anshu Kumar": "https://www.linkedin.com/in/artistic-programmer/",
       "Babar Mohiudin Mir": "https://www.linkedin.com/in/babar-mohiudin-mir-32bb18304",
+      "Aditya Narayan": "https://www.linkedin.com/in/aditya-narayan-laha-b8a3a0384/",
       "Preetika Mishra": "https://linkedin.com/in/preetika-mishra-647230383",
-      "Krishna Vishnoi": "https://www.linkedin.com/in/krishna-vishnoi-353289420?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-      "Soumyakanta Sahu": "https://www.linkedin.com/in/soumyakanta-sahu-402a11428?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-      "Ankit Singh": "https://www.linkedin.com/in/ankit-singh-73b258367?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "Krishna Vishnoi": "https://www.linkedin.com/in/krishna-vishnoi-353289420",
+      "Soumyakanta Sahu": "https://www.linkedin.com/in/soumyakanta-sahu-402a11428",
+      "Mahika Singh": "https://www.linkedin.com/in/mahika-singh-497213383",
+      "Ankit Singh": "https://www.linkedin.com/in/ankit-singh-73b258367",
       "Ayush Gupta": "https://www.linkedin.com/in/ayush-gupta-655624394/",
       "Amitesh Sarangi": "https://www.linkedin.com/in/amitesh-sarangi-933672371/",
       "Ojas Raj": "https://www.linkedin.com/in/ojasraj",
@@ -422,6 +678,8 @@ export const domainTeams: DomainTeam[] = [
         name: "Yug",
         image: "/images/team/yug.jpg",
         linkedin: "https://www.linkedin.com/in/yugagarwal005/",
+        github: "https://github.com/YugAgarwal005",
+        year: "3rd",
       },
       { name: "Chandra Shekhar", image: "/images/team/sekhar.jpg" },
     ],
@@ -436,8 +694,8 @@ export const domainTeams: DomainTeam[] = [
       "Ashika Choudhary",
     ],
     memberUrls: {
-      "Shubranshu Kumar Mishra": "https://www.linkedin.com/in/shubranshu-mishra-0608092b5?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-      "Aryan Verma": "https://www.linkedin.com/in/aryan-verma-58177a2ba?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "Shubranshu Kumar Mishra": "https://www.linkedin.com/in/shubranshu-mishra-0608092b5",
+      "Aryan Verma": "https://www.linkedin.com/in/aryan-verma-58177a2ba",
       "Preeti Pragyan Mishra": "https://linkedin.com/in/preeti-pragyan-mishra-05382a31b",
       "Hariom Joshi": "https://linkedin.com/in/hariomjoshi45",
       "Vaibhav Maheshwari": "https://www.linkedin.com/in/vaibhav-maheshwari-836b14381",
@@ -472,13 +730,14 @@ export const domainTeams: DomainTeam[] = [
       "Akshay Kumar",
     ],
     memberUrls: {
-      "Mohd Arhaan Siddiqui": "https://www.linkedin.com/in/mohd-arhaan-siddiqui-279aba373/?isSelfProfile=true",
-      "Devank Joshi": "https://www.linkedin.com/in/devank-joshi-2811933ba?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "Mohd Arhaan Siddiqui": "https://www.linkedin.com/in/mohd-arhaan-siddiqui-279aba373/",
+      "Devank Joshi": "https://www.linkedin.com/in/devank-joshi-2811933ba",
+      "Misbah Banday": "https://www.linkedin.com/in/misbah-banday-1242121b3",
       "R Yamuna": "https://www.linkedin.com/in/yamuna-r-a2a556416",
       "Yamuna": "https://www.linkedin.com/in/yamuna-r-a2a556416",
       "Ashutosh Mishra": "https://www.linkedin.com/in/ashutosh-mishra-algopsycho77",
       "Ashutosh": "https://www.linkedin.com/in/ashutosh-mishra-algopsycho77",
-      "Akshay Kumar": "https://www.linkedin.com/in/akshay-kumar-5779b5383?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "Akshay Kumar": "https://www.linkedin.com/in/akshay-kumar-5779b5383",
     },
   },
   {
@@ -492,7 +751,13 @@ export const domainTeams: DomainTeam[] = [
     stack: ["Figma Tokens", "Design Systems", "Prototyping", "NeoBrutalism"],
     wing: "design",
     leads: [{ name: "Jyoti Shankar", image: "/images/team/design.jpg" }],
-    members: ["Aditi Samal", "Rudra Kedia", "Shree Das", "Samyabrata Jana"],
+    members: ["Samyabrata Jana", "Rudra Kedia", "Shree Das", "Laxmi Bagh", "Aditi Samal"],
+    memberUrls: {
+      "Samyabrata Jana": "https://www.linkedin.com/in/samyabrata01",
+      "Rudra Kedia": "https://www.linkedin.com/in/rudra-kedia-b425043rk",
+      "Shree Das": "https://www.linkedin.com/in/shree-das-a554a1392/",
+      "Laxmi Bagh": "https://www.linkedin.com/in/laxmi-bagh-3bb29736a",
+    },
   },
   {
     id: "management",
@@ -531,6 +796,8 @@ export const psocLeads: RosterMember[] = [
     image: "/images/team/tanim.png",
     position: "50% 20%",
     linkedin: "https://www.linkedin.com/in/tanim10",
+    github: "https://www.github.com/Tanim-10",
+    year: "3rd",
   },
 ];
 
